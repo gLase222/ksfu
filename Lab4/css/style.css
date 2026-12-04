@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f4ee; color: #172f32; font: 16px/1.55 system-ui, sans-serif; }
+main { width: min(94%, 850px); margin: 3rem auto; }
+h1, h2 { line-height: 1.15; }
+a { color: #146157; text-underline-offset: .2em; }
+section, fieldset { background: white; padding: 1.25rem; margin-block: 1rem; border: 1px solid #c9d4cd; border-radius: .5rem; }
+input, select, textarea, button { font: inherit; max-width: 100%; }
+input, select, textarea { padding: .5rem; border: 1px solid #84968d; border-radius: .25rem; }
+button { cursor: pointer; background: #155e54; color: white; border: 0; border-radius: .25rem; padding: .5rem .85rem; }
+button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid #d48730; outline-offset: 2px; }
+output { display: block; white-space: pre-wrap; overflow-wrap: anywhere; margin-block: 1rem; }
+table { width: 100%; border-collapse: collapse; } th, td { padding: .45rem; border-bottom: 1px solid #ccd5ce; text-align: left; }
+nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+
+.space { height: 330px; background: radial-gradient(ellipse at bottom,#275564,#101c34); display:grid; place-items:center; border-radius:12px; }
+.rocket { width:110px; height:215px; position:relative; transform:rotate(22deg); }
+.rocket i { position:absolute; }
+.hull { inset:0 24px 30px; background:linear-gradient(90deg,#9aabb8,#f2f4ea 50%,#b1bfc0); border-radius:65% 65% 18% 18%; }
+.port { width:37px; height:37px; left:37px; top:70px; border:5px solid #536a71; background:#a1e2e8; border-radius:50%; }
+.fin { bottom:25px; width:40px; height:74px; background:#ed7951; }
+.left { left:0; clip-path:polygon(100% 0,100% 100%,0 100%); } .right { right:0; clip-path:polygon(0 0,100% 100%,0 100%); }
+.flame { bottom:0; left:39px; width:32px; height:32px; background:#ffbe4a; clip-path:polygon(0 0,100% 0,50% 100%); }
+.clock { display:inline-flex; background:#132b2c; padding:.25em .5em; border-radius:.18em; color:#a0f4be; font:clamp(28px,8vw,64px)/1 monospace; transition:box-shadow .3s; }
+.clock:hover { box-shadow:0 0 15px #70af96; } .window { display:block; height:1em; overflow:hidden; }
+.roll,.roll span { display:block; } .roll span { height:1em; }
+.hours { animation:roll 86400s steps(24,end) infinite; } .minutes { animation:roll 3600s steps(60,end) infinite; } .seconds { animation:roll 60s steps(60,end) infinite; }
+@keyframes roll { to { transform:translateY(-100%); } }

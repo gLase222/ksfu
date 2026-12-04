@@ -1,0 +1,71 @@
+body { margin: 0; background: black; color: white; font: 12px Arial,sans-serif; }
+main { display: flex; flex-wrap: wrap; }
+.cell { display: none; box-sizing: border-box; }
+.cell span { display: flex; height: var(--height); box-sizing: border-box; border: 15px solid black; background: var(--color); align-items: center; justify-content: center; }
+@media (max-width: 767.98px) {
+  body { font-size: 12px; }
+  .c10 { display: block; order: 0; flex: 0 0 calc(100% * 8 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c13 { display: block; order: 1; flex: 0 0 calc(100% * 4 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c20 { display: block; order: 10; flex: 0 0 calc(100% * 6 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 300px; --height: 300px; }
+  .c21 { display: block; order: 11; flex: 0 0 calc(100% * 6 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 300px; --height: 300px; }
+  .c22 { display: block; order: 20; flex: 0 0 calc(100% * 12 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 300px; --height: 300px; }
+  .c32 { display: block; order: 30; flex: 0 0 calc(100% * 12 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 300px; --height: 300px; }
+  .c35 { display: block; order: 40; flex: 0 0 calc(100% * 6 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c36 { display: block; order: 41; flex: 0 0 calc(100% * 6 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c33 { display: block; order: 50; flex: 0 0 calc(100% * 6 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c34 { display: block; order: 51; flex: 0 0 calc(100% * 6 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c50 { display: block; order: 60; flex: 0 0 calc(100% * 6 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c51 { display: block; order: 61; flex: 0 0 calc(100% * 6 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c60 { display: block; order: 70; flex: 0 0 calc(100% * 12 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 300px; --height: 300px; }
+  .c62 { display: block; order: 80; flex: 0 0 calc(100% * 12 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c63 { display: block; order: 90; flex: 0 0 calc(100% * 12 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c64 { display: block; order: 100; flex: 0 0 calc(100% * 12 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 300px; --height: 300px; }
+}
+@media (min-width: 768px) and (max-width: 1199.98px) {
+  body { font-size: 14px; }
+  .c10 { display: block; order: 0; flex: 0 0 calc(100% * 4 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c11 { display: block; order: 1; flex: 0 0 calc(100% * 4 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c13 { display: block; order: 2; flex: 0 0 calc(100% * 4 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c20 { display: block; order: 10; flex: 0 0 calc(100% * 6 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c21 { display: block; order: 11; flex: 0 0 calc(100% * 6 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c22 { display: block; order: 20; flex: 0 0 calc(100% * 12 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c30 { display: block; order: 30; flex: 0 0 calc(100% * 3 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 300px; --height: 300px; }
+  .c32 { display: block; order: 31; flex: 0 0 calc(100% * 4.5 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 300px; --height: 300px; }
+  .c33 { display: block; order: 32; flex: 0 0 calc(100% * 2.25 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 300px; --height: 300px; }
+  .c34 { display: block; order: 33; flex: 0 0 calc(100% * 2.25 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 300px; --height: 300px; }
+  .c31 { display: block; order: 40; flex: 0 0 calc(100% * 3 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c35 { display: block; order: 41; flex: 0 0 calc(100% * 2.25 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c36 { display: block; order: 42; flex: 0 0 calc(100% * 2.25 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c37 { display: block; order: 43; flex: 0 0 calc(100% * 4.5 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c50 { display: block; order: 50; flex: 0 0 calc(100% * 4 / 12); margin-inline: calc(100% * 1 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c51 { display: block; order: 51; flex: 0 0 calc(100% * 4 / 12); margin-inline: calc(100% * 2 / 12) calc(100% * 1 / 12); height: 150px; --height: 150px; }
+  .c60 { display: block; order: 60; flex: 0 0 calc(100% * 4 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 300px; }
+  .c62 { display: block; order: 61; flex: 0 0 calc(100% * 4 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c64 { display: block; order: 62; flex: 0 0 calc(100% * 4 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 300px; }
+  .c63 { display: block; order: 70; flex: 0 0 calc(100% * 4 / 12); margin-inline: calc(100% * 4 / 12) calc(100% * 4 / 12); height: 150px; --height: 150px; }
+}
+@media (min-width: 1200px) {
+  body { font-size: 16px; }
+  .c10 { display: block; order: 0; flex: 0 0 calc(100% * 3 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c11 { display: block; order: 1; flex: 0 0 calc(100% * 3 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c12 { display: block; order: 2; flex: 0 0 calc(100% * 3 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c13 { display: block; order: 3; flex: 0 0 calc(100% * 3 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c20 { display: block; order: 10; flex: 0 0 calc(100% * 4 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c22 { display: block; order: 11; flex: 0 0 calc(100% * 8 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 300px; }
+  .c21 { display: block; order: 20; flex: 0 0 calc(100% * 4 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 8 / 12); height: 150px; --height: 150px; }
+  .c30 { display: block; order: 30; flex: 0 0 calc(100% * 3 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 225px; }
+  .c32 { display: block; order: 31; flex: 0 0 calc(100% * 4.5 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 300px; }
+  .c35 { display: block; order: 32; flex: 0 0 calc(100% * 2.25 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c36 { display: block; order: 33; flex: 0 0 calc(100% * 2.25 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c37 { display: block; order: 40; flex: 0 0 calc(100% * 4.5 / 12); margin-inline: calc(100% * 7.5 / 12) calc(100% * 0 / 12); height: 75px; --height: 300px; }
+  .c31 { display: block; order: 50; flex: 0 0 calc(100% * 3 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 9 / 12); height: 75px; --height: 225px; }
+  .c33 { display: block; order: 60; flex: 0 0 calc(100% * 2.25 / 12); margin-inline: calc(100% * 3 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c34 { display: block; order: 61; flex: 0 0 calc(100% * 2.25 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 4.5 / 12); height: 150px; --height: 150px; }
+  .c50 { display: block; order: 70; flex: 0 0 calc(100% * 2 / 12); margin-inline: calc(100% * 2 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c51 { display: block; order: 71; flex: 0 0 calc(100% * 2 / 12); margin-inline: calc(100% * 4 / 12) calc(100% * 2 / 12); height: 150px; --height: 150px; }
+  .c60 { display: block; order: 80; flex: 0 0 calc(100% * 3 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 300px; }
+  .c61 { display: block; order: 81; flex: 0 0 calc(100% * 3 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 300px; }
+  .c62 { display: block; order: 82; flex: 0 0 calc(100% * 3 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c63 { display: block; order: 83; flex: 0 0 calc(100% * 3 / 12); margin-inline: calc(100% * 0 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+  .c64 { display: block; order: 90; flex: 0 0 calc(100% * 6 / 12); margin-inline: calc(100% * 6 / 12) calc(100% * 0 / 12); height: 150px; --height: 150px; }
+}

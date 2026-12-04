@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проверка анкеты</title><link rel="stylesheet" href="css/style.css"><script defer src="js/main.js"></script></head>
+<body><main>
+<header class="form-header"><h1>Анкета разработчика C++</h1></header>
+<form id="candidate" method="post"><fieldset><legend>Контакты</legend>
+<div class="field"><label for="name">Имя</label><input id="name" name="name" type="text" placeholder="Имя" required maxlength="120"></div>
+<div class="field"><label for="surname">Фамилия</label><input id="surname" name="surname" type="text" placeholder="Фамилия" required maxlength="120"></div>
+<div class="field"><label for="email">Электронная почта</label><input id="email" name="email" type="email" placeholder="Электронная почта" required maxlength="120"></div>
+<div class="field"><label for="phone">Телефон</label><input id="phone" name="phone" type="tel" placeholder="Телефон" required maxlength="24"></div>
+</fieldset>
+<fieldset><legend>Опыт и навыки</legend>
+<div class="field"><label for="experience">Опыт работы на C++ (лет)</label><input id="experience" name="experience" type="number" placeholder="Опыт работы на C++ (лет)" required min="0" max="60" step="1"></div>
+<div class="field"><label for="level">Уровень</label><select required name="level" id="level"><option value="">Выберите уровень</option><option>Junior</option><option>Middle</option><option>Senior</option></select></div>
+<div class="field"><label for="skills">Навыки C++</label><textarea id="skills" name="skills" required maxlength="2000" placeholder="Навыки C++"></textarea></div>
+</fieldset>
+<label class="consent"><input id="consent" type="checkbox" name="consent" required> <span>Согласен на обработку анкеты</span></label>
+<button type="submit">Отправить анкету</button>
+</form>
+<p id="status" role="status"></p><dl id="result" hidden></dl></main></body></html>

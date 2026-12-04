@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f4ee; color: #172f32; font: 16px/1.55 system-ui, sans-serif; }
+main { width: min(94%, 850px); margin: 3rem auto; }
+h1, h2 { line-height: 1.15; }
+a { color: #146157; text-underline-offset: .2em; }
+section, fieldset { background: white; padding: 1.25rem; margin-block: 1rem; border: 1px solid #c9d4cd; border-radius: .5rem; }
+input, select, textarea, button { font: inherit; max-width: 100%; }
+input, select, textarea { padding: .5rem; border: 1px solid #84968d; border-radius: .25rem; }
+button { cursor: pointer; background: #155e54; color: white; border: 0; border-radius: .25rem; padding: .5rem .85rem; }
+button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid #d48730; outline-offset: 2px; }
+output { display: block; white-space: pre-wrap; overflow-wrap: anywhere; margin-block: 1rem; }
+table { width: 100%; border-collapse: collapse; } th, td { padding: .45rem; border-bottom: 1px solid #ccd5ce; text-align: left; }
+nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+
+form { display:grid; gap:.75rem; background:white; padding:1.2rem; margin-block:1rem; } label { display:grid; gap:.3rem; } button { justify-self:start; } textarea { min-height:7em; } .post-text {white-space:pre-wrap;overflow-wrap:anywhere;} .table-scroll { overflow-x:auto; }
